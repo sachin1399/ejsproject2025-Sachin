@@ -1,0 +1,259 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login Page</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+      }
+      body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        background: #f2f2f2;
+      }
+      .container {
+        width: 80%;
+        max-width: 900px;
+        background: #fff;
+        display: flex;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+      }
+      .left {
+        width: 50%;
+        padding: 40px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+      .left h2 {
+        margin-bottom: 20px;
+        color: #333;
+      }
+      .left input {
+        width: 100%;
+        padding: 12px;
+        margin: 10px 0;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        font-size: 16px;
+      }
+      .left button {
+        width: 100%;
+        padding: 12px;
+        background: #007bff;
+        color: #fff;
+        border: none;
+        border-radius: 6px;
+        font-size: 16px;
+        cursor: pointer;
+        transition: background 0.3s;
+      }
+      .left button:hover {
+        background: #0056b3;
+      }
+      .right {
+        width: 50%;
+        background: #007bff;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .right img {
+        width: 150px;
+        border-radius: 50%;
+      }
+      /* Responsive */
+      @media (max-width: 768px) {
+        .container {
+          flex-direction: column;
+          width: 95%;
+        }
+        .left,
+        .right {
+          width: 100%;
+        }
+        .right {
+          padding: 20px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="left">
+        <h2>Login</h2>
+        <form action="/login" method="post">
+          <label for="">Email</label>
+          <input
+            type="text"
+            placeholder="enter you email"
+            class="form-control"
+            name="email"
+          />
+          <label for="">Password</label>
+          <input
+            type="password"
+            placeholder="Password"
+            class="form-control"
+            name="password"
+          />
+          <button type="submit" value="login">Login</button>
+          <div class="pt"><p>New user  || <a href="/user/signup">SignUp</a></p></div>
+        </form>
+      </div>
+      <div class="right">
+        <img src="R.jpeg" alt="Logo" />
+      </div>
+    </div>
+  </body>
+</html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login Page</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      }
+
+      body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        background: #e0e5ec;
+      }
+
+      .container {
+        width: 80%;
+        max-width: 900px;
+        background: #e0e5ec;
+        display: flex;
+        border-radius: 20px;
+        box-shadow: 20px 20px 60px #bebebe, -20px -20px 60px #ffffff;
+        overflow: hidden;
+      }
+
+      .left {
+        width: 50%;
+        padding: 40px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+
+      .left h2 {
+        margin-bottom: 20px;
+        color: #333;
+        text-align: center;
+      }
+
+      .left label {
+        margin-top: 10px;
+        font-weight: bold;
+        color: #555;
+      }
+
+      .left input {
+        width: 100%;
+        padding: 12px;
+        margin: 10px 0;
+        border: none;
+        border-radius: 12px;
+        background: #e0e5ec;
+        box-shadow: inset 5px 5px 10px #bebebe, inset -5px -5px 10px #ffffff;
+        font-size: 16px;
+        outline: none;
+      }
+
+      .left button {
+        width: 100%;
+        padding: 12px;
+        margin-top: 20px;
+        background: #e0e5ec;
+        border: none;
+        border-radius: 12px;
+        box-shadow: 5px 5px 15px #bebebe, -5px -5px 15px #ffffff;
+        font-size: 16px;
+        cursor: pointer;
+        color: #333;
+        transition: all 0.3s ease;
+      }
+
+      .left button:hover {
+        box-shadow: inset 5px 5px 10px #bebebe, inset -5px -5px 10px #ffffff;
+      }
+
+      .pt {
+        margin-top: 20px;
+        text-align: center;
+      }
+
+      .pt a {
+        color: #007bff;
+        text-decoration: none;
+      }
+
+      .right {
+        width: 50%;
+        background: #e0e5ec;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 40px;
+      }
+
+      .right img {
+        width: 200px;
+        border-radius: 50%;
+        box-shadow: 10px 10px 30px #bebebe, -10px -10px 30px #ffffff;
+      }
+
+      @media (max-width: 768px) {
+        .container {
+          flex-direction: column;
+          width: 95%;
+        }
+        .left,
+        .right {
+          width: 100%;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="left">
+        <h2>Login</h2>
+        <form action="/login" method="post">
+          <label>Email</label>
+          <input type="text" placeholder="Enter your email" name="email" />
+          <label>Password</label>
+          <input type="password" placeholder="Enter your password" name="password" />
+          <button type="submit">Login</button>
+          <div class="pt">
+            <p>New user? <a href="/user/signup">Sign Up</a></p>
+          </div>
+        </form>
+      </div>
+      <div class="right">
+        <img src="logo student.png" alt="Logo" />
+      </div>
+    </div>
+  </body>
+</html>

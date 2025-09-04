@@ -71,6 +71,7 @@ async function editStudent(req,res){
         student.rollNo=req.body.rollNo;   //pehla rollNo present wala rollno. hai and second updated wala  same as it is in the below of code 
         student.studentName=req.body.studentName;
         student.fatherName=req.body.fatherName;
+        student.motherName=req.body.motherName;
         student.course=req.body.course;
         student.branch=req.body.branch;
         student.yearOfAdmission=req.body.yearOfAdmission;
